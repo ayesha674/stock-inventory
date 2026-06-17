@@ -1,0 +1,6 @@
+{
+  "name": "Stock and Inventory System",
+  "description": "An interactive inventory management system, dashboard, and production-ready Flutter/Dart architecture code explorer.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
